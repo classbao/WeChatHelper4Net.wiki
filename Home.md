@@ -6,7 +6,7 @@
 
 1.2，验证URL有效性，即验证消息的确来自微信服务器。开发者提交信息后，微信服务器将发送GET请求到填写的服务器地址URL上，GET请求携带4个参数`signature`，`timestamp`，`nonce`，`echostr`。 具体过程如下：
 
-_下面的Token需要和微信公众平台后台设置的Token同步，如果经常更换建议写入Web.config等配置文件（实际使用过程中两列建议使用数字+英文大小写改写Token，Token一旦被破解，微信请求将很容易被伪造！）：_
+_在样例项目SampleWebApp（MVC）里面的 Controllers/WeChatController.cs 下面的Token需要和微信公众平台后台设置的Token同步，如果经常更换建议写入Web.config等配置文件（实际使用过程中两列建议使用数字+英文大小写改写Token，Token一旦被破解，微信请求将很容易被伪造！）：_
 
 ```C#
 /// <summary>
