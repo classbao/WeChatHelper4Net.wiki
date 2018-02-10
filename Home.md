@@ -1,10 +1,10 @@
-# 1，开始接入
+# 开始接入
 
 欢迎使用本开源库。如果您是第一次使用，请按照以下步骤接入：
 
-1.1，您在微信平台申请并且审核通过后，会拿到AppID，AppSecret。然后就可以在微信平台填写服务器配置（填写您的Web站点用来接收微信消息的URL，和您自定义的Token）。请确保您的URL外网可访问，并且符合微信的接入URL规范。
+1，您在微信平台申请并且审核通过后，会拿到AppID，AppSecret。然后就可以在微信平台填写服务器配置（填写您的Web站点用来接收微信消息的URL，和您自定义的Token）。请确保您的URL外网可访问，并且符合微信的接入URL规范。
 
-1.2，验证URL有效性，即验证消息的确来自微信服务器。开发者提交信息后，微信服务器将发送GET请求到填写的服务器地址URL上，GET请求携带4个参数`signature`，`timestamp`，`nonce`，`echostr`。 具体过程如下：
+2，验证URL有效性，即验证消息的确来自微信服务器。开发者提交信息后，微信服务器将发送GET请求到填写的服务器地址URL上，GET请求携带4个参数`signature`，`timestamp`，`nonce`，`echostr`。 具体过程如下：
 
 _在样例项目SampleWebApp（MVC）里面的 Controllers/WeChatController.cs 下面的Token需要和微信公众平台后台设置的Token同步，如果经常更换建议写入Web.config等配置文件（实际使用过程中两列建议使用数字+英文大小写改写Token，Token一旦被破解，微信请求将很容易被伪造！）：_
 
