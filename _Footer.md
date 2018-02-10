@@ -1,1 +1,1 @@
-最全面且易上手的终身免费SDK
+最全面且易上手的终身免费SDK-[weibo](https://weibo.com/xiongzaiqiren)|[cnblogs](https://www.cnblogs.com/xiongzaiqiren)|微信公众号`xiongzaiqirenGG`|QQ群`125012893`
