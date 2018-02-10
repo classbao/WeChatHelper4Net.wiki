@@ -43,7 +43,7 @@ public ActionResult Index()
 }
 ```
 
-
+以上2步帮您实现与微信平台的对接，马上去试试吧。
 
     
 
