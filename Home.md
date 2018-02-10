@@ -45,5 +45,6 @@ public ActionResult Index()
 
 以上2步帮您实现与微信平台的对接，马上去试试吧。
 
-    
+# 各模块功能文档：
+> [自定义菜单](https://github.com/classbao/WeChatHelper4Net/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%8F%9C%E5%8D%95)
 
