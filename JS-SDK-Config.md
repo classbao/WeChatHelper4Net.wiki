@@ -107,5 +107,5 @@ JsonHelper.Serialize(Models.TokenOrTicket.GetJSConfig(Request.Url.AbsoluteUri))
 就这样了，赶快去试试吧。
 
 ### 相关文档：
-> [授权票据AccessToken](https://github.com/classbao/WeChatHelper4Net/wiki/AccessToken) <br>
+> [访问令牌AccessToken](https://github.com/classbao/WeChatHelper4Net/wiki/AccessToken) <br>
 > [JS-SDK](https://github.com/classbao/WeChatHelper4Net/wiki/JS-SDK) <br>
