@@ -74,11 +74,15 @@ string access_token = Models.TokenOrTicket.GetAccessToken().access_token;
 Menu.CreateMenu(button, Models.TokenOrTicket.GetAccessToken().access_token)
 ```
 
-注意：
-在使用以上代码之前，您还必需在配置文件中设置必要的appSettings：
+### 注意：
+在使用以上代码之前，您还要在配置文件中设置必要的appSettings：
 ```xml
 <add key="WeChatAppId" value="您的AppId值"/>
 <add key="WeChatAppSecret" value="您的AppSecret值"/>
 ```
+
+### 其他：
+> 1，还提供了`AccessToken.CheckAccessToken`方法用于公共的AccessToken过期验证，由于我们在模块内部已经集成了该验证，所以不需要您再次调用该方法进行重复验证；<br>
+> 2，委托中从用户自定义获取和自定义存储设置是非必需的，建议您按以上代码完善自己的代码。如果您不想写也没关系，我们在模块里已经集成了应用程序级缓存`HttpRuntime.Cache`。
 
 就这样了，赶快去试试吧。
