@@ -81,6 +81,15 @@ public static WeChatHelper4Net.Models.JSSDK.JSSDKConfig GetJSConfig(string url)
 
 然后，您就可以在页面调用JS-SDK的授权配置信息的时候用到它。例如：
 ```C#
+var jsConfig = Models.TokenOrTicket.GetJSConfig(Request.Url.AbsoluteUri);
+/*
+    jsConfig.appId
+    jsConfig.timestamp
+    jsConfig.nonceStr
+    jsConfig.signature
+*/
+
+// 或者调用AJAX返回json
 JsonHelper.Serialize(Models.TokenOrTicket.GetJSConfig(Request.Url.AbsoluteUri))
 ```
 
